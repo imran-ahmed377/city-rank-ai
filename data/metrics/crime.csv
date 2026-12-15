@@ -1,61 +1,61 @@
 city,metric,value,period,source,fetched_at
-ajax,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-ajax,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-brampton,crime_severity_index,59.41,2025 · Peel Regional Police,crime,2026-12-08T05:13:20Z
-brampton,violent_crime_severity_index,76.9,2025 · Peel Regional Police,crime,2026-12-08T05:13:20Z
-calgary,crime_severity_index,61.66,2025,crime,2026-12-08T05:13:20Z
-calgary,violent_crime_severity_index,68.49,2025,crime,2026-12-08T05:13:20Z
-edmonton,crime_severity_index,95.55,2025,crime,2026-12-08T05:13:20Z
-edmonton,violent_crime_severity_index,110.52,2025,crime,2026-12-08T05:13:20Z
-halifax,crime_severity_index,68.61,2025,crime,2026-12-08T05:13:20Z
-halifax,violent_crime_severity_index,89.39,2025,crime,2026-12-08T05:13:20Z
-hamilton,crime_severity_index,54.82,2025,crime,2026-12-08T05:13:20Z
-hamilton,violent_crime_severity_index,68.79,2025,crime,2026-12-08T05:13:20Z
-kelowna,crime_severity_index,103.68,2025,crime,2026-12-08T05:13:20Z
-kelowna,violent_crime_severity_index,101.94,2025,crime,2026-12-08T05:13:20Z
-kitchener-waterloo,crime_severity_index,66.82,2025,crime,2026-12-08T05:13:20Z
-kitchener-waterloo,violent_crime_severity_index,85.09,2025,crime,2026-12-08T05:13:20Z
-london,crime_severity_index,65.95,2025,crime,2026-12-08T05:13:20Z
-london,violent_crime_severity_index,79.59,2025,crime,2026-12-08T05:13:20Z
-markham,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-markham,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-milton,crime_severity_index,30.61,2025 · Halton Regional Police,crime,2026-12-08T05:13:20Z
-milton,violent_crime_severity_index,26.26,2025 · Halton Regional Police,crime,2026-12-08T05:13:20Z
-mississauga,crime_severity_index,59.41,2025 · Peel Regional Police,crime,2026-12-08T05:13:20Z
-mississauga,violent_crime_severity_index,76.9,2025 · Peel Regional Police,crime,2026-12-08T05:13:20Z
-montreal,crime_severity_index,61.29,2025,crime,2026-12-08T05:13:20Z
-montreal,violent_crime_severity_index,92.04,2025,crime,2026-12-08T05:13:20Z
-oakville,crime_severity_index,30.61,2025 · Halton Regional Police,crime,2026-12-08T05:13:20Z
-oakville,violent_crime_severity_index,26.26,2025 · Halton Regional Police,crime,2026-12-08T05:13:20Z
-oshawa,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-oshawa,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-ottawa,crime_severity_index,52.76,2025,crime,2026-12-08T05:13:20Z
-ottawa,violent_crime_severity_index,68.78,2025,crime,2026-12-08T05:13:20Z
-pickering,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-pickering,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-08T05:13:20Z
-quebec-city,crime_severity_index,54.97,2025,crime,2026-12-08T05:13:20Z
-quebec-city,violent_crime_severity_index,81.02,2025,crime,2026-12-08T05:13:20Z
-regina,crime_severity_index,87.36,2025,crime,2026-12-08T05:13:20Z
-regina,violent_crime_severity_index,117.65,2025,crime,2026-12-08T05:13:20Z
-richmond-hill,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-richmond-hill,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-saskatoon,crime_severity_index,98.87,2025,crime,2026-12-08T05:13:20Z
-saskatoon,violent_crime_severity_index,130.64,2025,crime,2026-12-08T05:13:20Z
-scarborough,crime_severity_index,59.98,2025 · Toronto Police Service,crime,2026-12-08T05:13:20Z
-scarborough,violent_crime_severity_index,81.11,2025 · Toronto Police Service,crime,2026-12-08T05:13:20Z
-sherbrooke,crime_severity_index,50.25,2025,crime,2026-12-08T05:13:20Z
-sherbrooke,violent_crime_severity_index,77.85,2025,crime,2026-12-08T05:13:20Z
-st-catharines-niagara,crime_severity_index,53.84,2025,crime,2026-12-08T05:13:20Z
-st-catharines-niagara,violent_crime_severity_index,69.83,2025,crime,2026-12-08T05:13:20Z
-toronto,crime_severity_index,59.98,2025 · Toronto Police Service,crime,2026-12-08T05:13:20Z
-toronto,violent_crime_severity_index,81.11,2025 · Toronto Police Service,crime,2026-12-08T05:13:20Z
-vancouver,crime_severity_index,83.51,2025,crime,2026-12-08T05:13:20Z
-vancouver,violent_crime_severity_index,80.67,2025,crime,2026-12-08T05:13:20Z
-vaughan,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-vaughan,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-08T05:13:20Z
-victoria,crime_severity_index,74.57,2025,crime,2026-12-08T05:13:20Z
-victoria,violent_crime_severity_index,85.42,2025,crime,2026-12-08T05:13:20Z
-windsor,crime_severity_index,55.39,2025,crime,2026-12-08T05:13:20Z
-windsor,violent_crime_severity_index,70.78,2025,crime,2026-12-08T05:13:20Z
-winnipeg,crime_severity_index,113.42,2025,crime,2026-12-08T05:13:20Z
-winnipeg,violent_crime_severity_index,170.06,2025,crime,2026-12-08T05:13:20Z
+ajax,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+ajax,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+brampton,crime_severity_index,59.41,2025 · Peel Regional Police,crime,2026-12-15T21:53:19Z
+brampton,violent_crime_severity_index,76.9,2025 · Peel Regional Police,crime,2026-12-15T21:53:19Z
+calgary,crime_severity_index,61.66,2025,crime,2026-12-15T21:53:19Z
+calgary,violent_crime_severity_index,68.49,2025,crime,2026-12-15T21:53:19Z
+edmonton,crime_severity_index,95.55,2025,crime,2026-12-15T21:53:19Z
+edmonton,violent_crime_severity_index,110.52,2025,crime,2026-12-15T21:53:19Z
+halifax,crime_severity_index,68.61,2025,crime,2026-12-15T21:53:19Z
+halifax,violent_crime_severity_index,89.39,2025,crime,2026-12-15T21:53:19Z
+hamilton,crime_severity_index,54.82,2025,crime,2026-12-15T21:53:19Z
+hamilton,violent_crime_severity_index,68.79,2025,crime,2026-12-15T21:53:19Z
+kelowna,crime_severity_index,103.68,2025,crime,2026-12-15T21:53:19Z
+kelowna,violent_crime_severity_index,101.94,2025,crime,2026-12-15T21:53:19Z
+kitchener-waterloo,crime_severity_index,66.82,2025,crime,2026-12-15T21:53:19Z
+kitchener-waterloo,violent_crime_severity_index,85.09,2025,crime,2026-12-15T21:53:19Z
+london,crime_severity_index,65.95,2025,crime,2026-12-15T21:53:19Z
+london,violent_crime_severity_index,79.59,2025,crime,2026-12-15T21:53:19Z
+markham,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+markham,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+milton,crime_severity_index,30.61,2025 · Halton Regional Police,crime,2026-12-15T21:53:19Z
+milton,violent_crime_severity_index,26.26,2025 · Halton Regional Police,crime,2026-12-15T21:53:19Z
+mississauga,crime_severity_index,59.41,2025 · Peel Regional Police,crime,2026-12-15T21:53:19Z
+mississauga,violent_crime_severity_index,76.9,2025 · Peel Regional Police,crime,2026-12-15T21:53:19Z
+montreal,crime_severity_index,61.29,2025,crime,2026-12-15T21:53:19Z
+montreal,violent_crime_severity_index,92.04,2025,crime,2026-12-15T21:53:19Z
+oakville,crime_severity_index,30.61,2025 · Halton Regional Police,crime,2026-12-15T21:53:19Z
+oakville,violent_crime_severity_index,26.26,2025 · Halton Regional Police,crime,2026-12-15T21:53:19Z
+oshawa,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+oshawa,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+ottawa,crime_severity_index,52.76,2025,crime,2026-12-15T21:53:19Z
+ottawa,violent_crime_severity_index,68.78,2025,crime,2026-12-15T21:53:19Z
+pickering,crime_severity_index,43.18,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+pickering,violent_crime_severity_index,59.2,2025 · Durham Regional Police,crime,2026-12-15T21:53:19Z
+quebec-city,crime_severity_index,54.97,2025,crime,2026-12-15T21:53:19Z
+quebec-city,violent_crime_severity_index,81.02,2025,crime,2026-12-15T21:53:19Z
+regina,crime_severity_index,87.36,2025,crime,2026-12-15T21:53:19Z
+regina,violent_crime_severity_index,117.65,2025,crime,2026-12-15T21:53:19Z
+richmond-hill,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+richmond-hill,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+saskatoon,crime_severity_index,98.87,2025,crime,2026-12-15T21:53:19Z
+saskatoon,violent_crime_severity_index,130.64,2025,crime,2026-12-15T21:53:19Z
+scarborough,crime_severity_index,59.98,2025 · Toronto Police Service,crime,2026-12-15T21:53:19Z
+scarborough,violent_crime_severity_index,81.11,2025 · Toronto Police Service,crime,2026-12-15T21:53:19Z
+sherbrooke,crime_severity_index,50.25,2025,crime,2026-12-15T21:53:19Z
+sherbrooke,violent_crime_severity_index,77.85,2025,crime,2026-12-15T21:53:19Z
+st-catharines-niagara,crime_severity_index,53.84,2025,crime,2026-12-15T21:53:19Z
+st-catharines-niagara,violent_crime_severity_index,69.83,2025,crime,2026-12-15T21:53:19Z
+toronto,crime_severity_index,59.98,2025 · Toronto Police Service,crime,2026-12-15T21:53:19Z
+toronto,violent_crime_severity_index,81.11,2025 · Toronto Police Service,crime,2026-12-15T21:53:19Z
+vancouver,crime_severity_index,83.51,2025,crime,2026-12-15T21:53:19Z
+vancouver,violent_crime_severity_index,80.67,2025,crime,2026-12-15T21:53:19Z
+vaughan,crime_severity_index,50.28,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+vaughan,violent_crime_severity_index,63.17,2025 · York Regional Police,crime,2026-12-15T21:53:19Z
+victoria,crime_severity_index,74.57,2025,crime,2026-12-15T21:53:19Z
+victoria,violent_crime_severity_index,85.42,2025,crime,2026-12-15T21:53:19Z
+windsor,crime_severity_index,55.39,2025,crime,2026-12-15T21:53:19Z
+windsor,violent_crime_severity_index,70.78,2025,crime,2026-12-15T21:53:19Z
+winnipeg,crime_severity_index,113.42,2025,crime,2026-12-15T21:53:19Z
+winnipeg,violent_crime_severity_index,170.06,2025,crime,2026-12-15T21:53:19Z

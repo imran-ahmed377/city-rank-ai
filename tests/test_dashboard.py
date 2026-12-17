@@ -38,6 +38,30 @@ def test_render_site_writes_index_and_city_pages(tmp_path, store):
     assert (docs / "assets" / "compare.js").exists() and (docs / "assets" / "charts.js").exists()
 
 
+def test_pages_use_buttons_and_table_toggles(tmp_path, store):
+    """Navigation is rendered as buttons, and the rank chart has a Show/Hide table toggle."""
+    history = pd.DataFrame(
+        [{"date": d, "city": "toronto", "overall": s, "rank": r} for d, s, r in [("2026-10-14", 60.0, 4.0), ("2026-10-15", 58.0, 6.0)]]
+    )
+    store.append_history("rankings", history, key=["date", "city"])
+    docs = tmp_path / "docs"
+    render_site(_sample_result(), store, {"sources": []}, docs, generated_at=pd.Timestamp("2026-10-15T22:00Z").to_pydatetime())
+
+    index = (docs / "index.html").read_text(encoding="utf-8")
+    assert 'class="btn btn-primary" id="compare-top"' in index           # "Compare the top 3"
+
+    toronto = (docs / "city" / "toronto.html").read_text(encoding="utf-8")
+    assert 'class="btn btn-primary" href="../compare.html#toronto"' in toronto
+    assert '<summary class="btn btn-toggle">' in toronto and "Show rank history" in toronto
+    # The rank table lists the newest day first.
+    assert toronto.index("2026-10-15</td>") < toronto.index("2026-10-14</td>")
+    # Cities without history get no empty toggle.
+    assert "Show rank history" not in (docs / "city" / "calgary.html").read_text(encoding="utf-8")
+
+    compare = (docs / "compare.html").read_text(encoding="utf-8")
+    assert 'id="copy-link"' in compare
+
+
 def test_refresh_label():
     assert refresh_label(0) == "every run"
     assert refresh_label(12) == "every 12 hours"

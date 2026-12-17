@@ -46,7 +46,8 @@ city_rank/
   scoring.py       metric score (min-max) -> category mean -> weighted overall + rank
   pipeline.py      CLI + orchestration (refresh intervals, retry missing cities, run_status.json)
   dashboard.py     builds template contexts; render_site() writes docs/
-  templates/       Jinja2: base.html, index.html, city.html, compare.html; skyline.svg (generated background art)
+  templates/       Jinja2: base.html, index.html, city.html, compare.html; macros.html (icons, Show/Hide table toggle);
+                   skyline.svg (generated background art)
   static/          style.css (color tokens, light/dark), theme.js (theme button), rankings.js (sliders),
                    charts.js (shared Plotly helpers), city.js (city charts), compare.js (3-city comparison)
 tests/             pytest, offline; synthetic data + tmp_path
@@ -72,6 +73,7 @@ Generated folders are git-ignored on `main`:
 - **Every source must isolate failures.** Use `for_each_city` for per-city APIs. Never let one city or one source crash the run.
 - **Keep the scoring formula in sync** between `scoring.score_overall` and `static/rankings.js` `overallScore`.
 - **Charts:** a single y-axis per chart (rain and snow get separate charts), colors from the CSS tokens, and a table equivalent for every chart.
+- **Buttons:** anything you can press uses `.btn` (`.btn-primary` for a view's one main action). Put a chart's table behind a Show/Hide toggle: `disclosure()` in `templates/macros.html`, or `disclosure()` in `compare.js`.
 - **Never log API keys.** `traffic.fetch_point` raises its own error so requests' message, which contains the URL and the key, never reaches the logs.
 - Tests must not use the network.
 

@@ -349,6 +349,11 @@ def build_city_context(
         "forecast": forecast_rows,
         "monthly": monthly_summary(daily),
         "monthly_numbers": monthly_frame(daily),
+        # Table twin of the rank chart, newest day first (formatted by the template filters).
+        "rank_rows": [
+            {"date": r.date, "rank": clean(r.rank), "overall": clean(r.overall)}
+            for r in history.iloc[::-1].itertuples(index=False)
+        ] if not history.empty else [],
         "traffic": traffic,
         "climate_window": f"{daily['date'].iloc[0]} to {daily['date'].iloc[-1]}" if not daily.empty else None,
         "charts": charts,

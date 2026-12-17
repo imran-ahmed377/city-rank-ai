@@ -1,0 +1,27 @@
+{# Small reusable pieces for the page templates.
+   Import with:  {% from "macros.html" import icon, disclosure %}
+
+   icon(name)        an inline stroke icon (24x24 grid, coloured by currentColor) for buttons
+   disclosure(what)  a "Show <what>" / "Hide <what>" toggle button that reveals the
+                     content passed with {% call %}. It is a native <details>/<summary>,
+                     so it works without JavaScript and is announced as an expandable button. #}
+
+{# Icon paths. Keep the same shapes in compare.js (ICONS), which builds buttons in JavaScript. #}
+{% set ICON_PATHS = {
+  "back": '<path d="M19 12H5M11 18l-6-6 6-6"/>',
+  "forward": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  "compare": '<rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="9.5" y="4" width="5" height="16" rx="1.5"/><rect x="16" y="4" width="5" height="16" rx="1.5"/>',
+  "chevron": '<path d="M6 9l6 6 6-6"/>',
+  "link": '<path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/>',
+} %}
+
+{% macro icon(name) -%}
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">{{ ICON_PATHS[name]|safe }}</svg>
+{%- endmacro %}
+
+{% macro disclosure(what) -%}
+<details class="disclosure">
+  <summary class="btn btn-toggle">{{ icon("chevron") }}<span class="when-closed">Show {{ what }}</span><span class="when-open">Hide {{ what }}</span></summary>
+  <div class="disclosure-body">{{ caller() }}</div>
+</details>
+{%- endmacro %}

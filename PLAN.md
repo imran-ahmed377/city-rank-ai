@@ -75,6 +75,13 @@ This file tracks what has been built and what comes next. Tick items off as they
 - [x] Added Scarborough as its own GTA entry (part of the City of Toronto: shares Toronto Police crime figures, no population figure).
 - [ ] After the deploy, check the live correlation between size and score (it should be about 0 once all cities have the new amenity metrics, which takes 2–3 runs).
 
+### Buttons (2026-12-17)
+- [x] One shared button style (`.btn` glass pill, `.btn-primary` solid main action) for every navigation link, action and toggle.
+  - [x] "Compare cities", "Compare the top 3", "Compare <city> with other cities" and "All rankings" are buttons with icons.
+  - [x] Table toggles are Show/Hide buttons with a chevron (`disclosure()` macro in `templates/macros.html`).
+- [x] City pages: new rank-history table (the rank chart had no table equivalent).
+- [x] Compare page: "Show … table" buttons under the climate, rank and traffic charts (they had no table equivalent), "City page" buttons, and a "Copy link to this comparison" button.
+
 ## Phase 3: Later / ideas
 
 - [ ] AI-written daily summary of rank changes. The user decided against this for now; it would need an Anthropic API key secret.

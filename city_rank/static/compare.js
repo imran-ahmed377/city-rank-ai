@@ -11,6 +11,9 @@
  *    least two cities have data and they are not all equal).
  *  - Charts are small multiples: one per city, with the SAME axis range across
  *    the three columns so heights can be compared by eye.
+ *  - Under each chart row a "Show ... table" toggle button reveals the same numbers
+ *    as a table, one column group per city (the charts' table equivalent).
+ *  - "Copy link to this comparison" copies the URL with the three cities in it.
  */
 (function () {
   "use strict";
@@ -52,6 +55,45 @@
   function scoredRow(label, values, htmls, higherIsBetter, note) {
     const best = bestOf(values, higherIsBetter);
     return row(label, htmls.map((h, i) => (best.has(i) ? '<span class="is-best">' + h + "</span>" + BEST : h)), note);
+  }
+
+  // ---- Buttons and table toggles -------------------------------------------------------
+
+  // Inline icons for the buttons built here. Same shapes as templates/macros.html.
+  const ICONS = {
+    chevron: '<path d="M6 9l6 6 6-6"/>',
+    forward: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  };
+  const icon = (name) => '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">' + ICONS[name] + "</svg>";
+
+  // A "Show <what>" / "Hide <what>" toggle button revealing `body`: the same markup as
+  // the disclosure() macro on the city pages. `key` lets render() keep it open when
+  // the cities change (the sections are rebuilt from scratch).
+  function disclosure(key, what, body) {
+    return '<details class="disclosure" data-key="' + esc(key) + '"><summary class="btn btn-toggle">' + icon("chevron") +
+      '<span class="when-closed">Show ' + esc(what) + '</span><span class="when-open">Hide ' + esc(what) + "</span></summary>" +
+      '<div class="disclosure-body">' + body + "</div></details>";
+  }
+
+  // Number -> fixed-decimals text, or null (shown as "—") when there is no value.
+  const fixed = (v, digits) => (isNum(v) ? v.toFixed(digits) : null);
+
+  // A table with one column group per selected city: the table twin of a chart row.
+  //   first   header of the row-label column, e.g. "Month"
+  //   sub     sub-column headers, repeated under every city, e.g. ["High", "Low"]
+  //   labels  one label per table row
+  //   cell    cell(city, rowIndex) -> one value per sub-column (null = no data)
+  function cityTable(first, sub, labels, cell, caption) {
+    const list = cities();
+    const cols = "<colgroup><col></colgroup>" + list.map(() => '<colgroup span="' + sub.length + '"></colgroup>').join("");
+    const head1 = '<tr><th scope="col" rowspan="2">' + esc(first) + "</th>" + list.map((c) =>
+      '<th scope="colgroup" colspan="' + sub.length + '" class="grp grp-head">' + esc(c.name) + "</th>").join("") + "</tr>";
+    const head2 = "<tr>" + list.map(() => sub.map((s, k) =>
+      '<th scope="col" class="num' + (k === 0 ? " grp" : "") + '">' + esc(s) + "</th>").join("")).join("") + "</tr>";
+    const body = labels.map((label, r) => "<tr><td>" + esc(label) + "</td>" + list.map((c) => cell(c, r).map((v, k) =>
+      '<td class="num' + (k === 0 ? " grp" : "") + '">' + esc(v ?? "—") + "</td>").join("")).join("") + "</tr>").join("");
+    return '<div class="table-scroll"><table class="cmp-table">' + cols + "<thead>" + head1 + head2 + "</thead><tbody>" + body +
+      "</tbody>" + (caption ? "<caption>" + esc(caption) + "</caption>" : "") + "</table></div>";
   }
 
   // ---- Which cities are selected -------------------------------------------------------
@@ -249,7 +291,11 @@
         '<span class="cmp-big">' + fmtScore(c.overall) + '</span><span class="muted small"> / 100</span>' +
         (isNum(c.coverage) && c.coverage < 0.999 ? '<div class="muted small">Some data missing (' + Math.round(c.coverage * 100) + "% of weight)</div>" : "")), true) +
       row("Population", pop.map((p) => esc(p.value || "—") + (p.period ? ' <span class="muted small">(' + esc(p.period) + ")</span>" : ""))) +
-      row("Full details", list.map((c) => '<a href="city/' + esc(c.slug) + '.html">' + esc(c.name) + " city page →</a>"));
+      // The city's name is in the column header, so the button text stays short;
+      // the hidden name tells screen readers which of the three buttons this is.
+      // (One wrapping <span>: bare text pieces would each become a flex item with a gap.)
+      row("Full details", list.map((c) => '<a class="btn btn-sm" href="city/' + esc(c.slug) + '.html"><span><span class="visually-hidden">' +
+        esc(c.name) + " </span>City page</span>" + icon("forward") + "</a>"));
   }
 
   function renderCategories(list) {
@@ -290,26 +336,52 @@
   function renderClimate(list) {
     const metric = (key) => list.map((c) => (c.metrics[key] || {}).raw);
     const show = (key, unit) => list.map((c) => esc((c.metrics[key] || {}).value || "—") + ' <span class="muted small">' + unit + "</span>");
+    // Table twin of the three monthly charts: every month the cities have data for.
+    const months = [...new Set(list.flatMap((c) => c.monthly.month))].sort();
+    const inMonth = (c, key, month, digits) => {
+      const i = c.monthly.month.indexOf(month);
+      return i < 0 ? null : fixed(c.monthly[key][i], digits);
+    };
+    const monthTable = months.length ? disclosure("climate", "monthly table", cityTable("Month", ["High", "Low", "Rain", "Snow"], months,
+      (c, r) => [inMonth(c, "temp_max_c", months[r], 1), inMonth(c, "temp_min_c", months[r], 1),
+                 inMonth(c, "rain_mm", months[r], 0), inMonth(c, "snowfall_cm", months[r], 0)],
+      "High and low: average of the daily values, °C. Rain (mm) and snow (cm): monthly totals.")) : "";
     document.getElementById("cmp-climate").innerHTML =
       row("Average high and low, by month", chartCells("cmp-temp", "No climate data."), "°C") +
       row("Rain per month", chartCells("cmp-rain", "No climate data."), "mm") +
       row("Snow per month", chartCells("cmp-snow", "No climate data."), "cm") +
+      monthTable +
       scoredRow("Extreme cold days (below −20 °C)", metric("cold_days"), show("cold_days", "days"), false) +
       scoredRow("Hot days (above 30 °C)", metric("hot_days"), show("hot_days", "days"), false) +
       scoredRow("Sunshine", metric("sunshine_hours"), show("sunshine_hours", "hours"), true);
   }
 
-  function renderRank() {
+  function renderRank(list) {
+    // Table twin of the rank charts: every ranked day, newest first.
+    const dates = [...new Set(list.flatMap((c) => c.rank_history.date))].sort().reverse();
+    const rankTable = dates.length ? disclosure("rank", "rank history", cityTable("Date", ["Rank", "Score"], dates, (c, r) => {
+      const h = c.rank_history;
+      const i = h.date.indexOf(dates[r]);
+      return i < 0 ? [null, null] : [fmtRank(h.rank[i]), fmtScore(h.overall[i])];
+    }, "Overall rank and score each day, with the default weights.")) : "";
     document.getElementById("cmp-rank").innerHTML =
-      row("Daily rank (default weights)", chartCells("cmp-rank", "Rank history builds up day by day."));
+      row("Daily rank (default weights)", chartCells("cmp-rank", "Rank history builds up day by day.")) + rankTable;
   }
 
   function renderTraffic(list) {
     const cong = list.map((c) => c.metrics.congestion_pct || {});
+    // Table twin of the weekday charts (Monday-Friday for every city), when any city has samples.
+    const hasTraffic = list.some((c) => c.traffic_weekday.morning_pct.concat(c.traffic_weekday.evening_pct).some(isNum));
+    const pct = (v) => (isNum(v) ? v.toFixed(1) + "%" : null);
+    const weekdays = list[0].traffic_weekday.weekday;
+    const trafficTable = hasTraffic ? disclosure("traffic", "weekday table", cityTable("Weekday", ["Morning", "Evening"], weekdays,
+      (c, r) => [pct(c.traffic_weekday.morning_pct[r]), pct(c.traffic_weekday.evening_pct[r])],
+      "How much slower than free-flowing traffic, averaged over every sampled weekday.")) : "";
     document.getElementById("cmp-traffic").innerHTML =
       scoredRow("Rush-hour congestion (last 30 days)", cong.map((m) => m.raw),
         cong.map((m) => '<span class="cmp-big">' + esc(m.value || "—") + '</span><span class="muted small">% slower</span>'), false) +
       row("Average by weekday", chartCells("cmp-traffic", "No traffic samples yet."), "morning vs evening rush, %") +
+      trafficTable +
       row("Days of data", list.map((c) => esc(c.traffic_days || 0)));
   }
 
@@ -427,8 +499,43 @@
     });
   }
 
+  // ---- "Copy link to this comparison" button ------------------------------------------------
+  // Copies the page address with the three cities in the hash. When the clipboard
+  // can't be used (old browser, permission blocked) it shows the link in a prompt
+  // to copy by hand instead.
+  function setupCopyLink() {
+    const button = document.getElementById("copy-link");
+    if (!button) return;
+    const label = button.querySelector(".btn-label");
+    const status = document.getElementById("copy-status");   // read out by screen readers
+    const idle = label.textContent;
+    let timer = 0;
+    button.addEventListener("click", async () => {
+      const url = location.href.split("#")[0] + "#" + picks.join(",");
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch (e) {
+        window.prompt("Copy this link to share the comparison:", url);
+        return;
+      }
+      // Confirm for 2 seconds: text + check mark + green, then back to normal.
+      label.textContent = "Link copied ✓";
+      status.textContent = "Link copied to the clipboard.";
+      button.classList.add("is-done");
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        label.textContent = idle;
+        status.textContent = "";
+        button.classList.remove("is-done");
+      }, 2000);
+    });
+    button.hidden = false;   // hidden in the HTML so it never shows without JavaScript
+  }
+
   // ---- Render everything for the current picks ---------------------------------------------
   function render() {
+    // Remember which table toggles are open: every section is rebuilt below.
+    const open = new Set(Array.from(document.querySelectorAll("details[data-key][open]"), (d) => d.dataset.key));
     const list = cities();
     renderHeader(list);
     renderOverview(list);
@@ -439,10 +546,12 @@
     renderRank(list);
     renderTraffic(list);
     renderMetrics(list);
+    document.querySelectorAll("details[data-key]").forEach((d) => { d.open = open.has(d.dataset.key); });
     drawCharts();
   }
 
   setupPickers();
+  setupCopyLink();
   render();
   C.onThemeChange(drawCharts);
 })();

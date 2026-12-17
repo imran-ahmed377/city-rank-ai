@@ -2,9 +2,10 @@
    The table is rendered here with the default weights (works without JavaScript);
    static/rankings.js re-scores and re-sorts the rows when sliders move. #}
 {% extends "base.html" %}
+{% from "macros.html" import icon %}
 
 {% block topbar %}
-<nav class="topnav"><a class="nav-link" href="compare.html">Compare cities</a></nav>
+<nav class="topnav" aria-label="Site"><a class="btn" href="compare.html">{{ icon("compare") }}Compare cities</a></nav>
 {% endblock %}
 
 {% block content %}
@@ -51,7 +52,7 @@
     <h2 id="rank-title">Rankings</h2>
     <span class="muted small" id="weights-state">Balanced weights</span>
     {# rankings.js keeps this link pointing at the current top 3 (it follows the sliders). #}
-    <a class="nav-link" id="compare-top" href="compare.html#{{ rows[:3]|map(attribute="slug")|join(",") }}">Compare the top 3 side by side →</a>
+    <a class="btn btn-primary" id="compare-top" href="compare.html#{{ rows[:3]|map(attribute="slug")|join(",") }}">{{ icon("compare") }}Compare the top 3 side by side</a>
   </div>
   <div class="table-scroll">
     <table id="rank-table">

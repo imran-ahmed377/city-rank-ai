@@ -4,20 +4,28 @@
    embedded at the bottom, so switching cities is instant and needs no reload.
    The chosen cities are kept in the URL (#toronto,calgary,halifax) for sharing. #}
 {% extends "base.html" %}
+{% from "macros.html" import icon %}
 
 {% block title %}Compare cities – {{ site_title }}{% endblock %}
 {% block description %}Compare any three of {{ total_cities }} Canadian cities side by side: scores, safety, jobs, housing, climate, air quality, traffic and amenities.{% endblock %}
 {% block head %}<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>{% endblock %}
 
 {% block topbar %}
-<nav class="topnav"><a class="breadcrumb" href="{{ root }}/index.html">← All rankings</a></nav>
+<nav class="topnav" aria-label="Site"><a class="btn" href="{{ root }}/index.html">{{ icon("back") }}All rankings</a></nav>
 {% endblock %}
 
 {% block content %}
-<header class="site-header">
-  <div class="kicker">Side by side</div>
-  <h1>Compare cities</h1>
-  <p class="lede">Pick any three cities to compare every score, statistic and chart. “Best” marks the strongest of the three on each measure.</p>
+<header class="site-header header-row">
+  <div>
+    <div class="kicker">Side by side</div>
+    <h1>Compare cities</h1>
+    <p class="lede">Pick any three cities to compare every score, statistic and chart. “Best” marks the strongest of the three on each measure.</p>
+  </div>
+  {# Copies a link to the current three cities. Hidden until compare.js wires it up. #}
+  <div class="header-actions">
+    <button type="button" class="btn" id="copy-link" hidden>{{ icon("link") }}<span class="btn-label">Copy link to this comparison</span></button>
+    <span class="visually-hidden" id="copy-status" aria-live="polite"></span>
+  </div>
 </header>
 
 <noscript><div class="card"><p>The comparison needs JavaScript. Each city's full details are on its own page, linked from the <a href="{{ root }}/index.html">rankings</a>.</p></div></noscript>

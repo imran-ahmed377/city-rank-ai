@@ -1,22 +1,28 @@
 {# City detail page: headline rank, category scores, current weather, charts and every metric.
    Charts are drawn by static/city.js from the JSON embedded at the bottom. #}
 {% extends "base.html" %}
+{% from "macros.html" import icon, disclosure %}
 
 {% block title %}{{ city.name }} – {{ site_title }}{% endblock %}
 {% block description %}{{ city.name }} ranks {{ rank|ordinal_rank }} of {{ total_cities }} Canadian cities on safety, jobs, housing, climate, air quality, traffic and amenities.{% endblock %}
 {% block head %}<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>{% endblock %}
 
 {% block topbar %}
-<nav class="topnav">
-  <a class="breadcrumb" href="{{ root }}/index.html">← All rankings</a>
-  <a class="nav-link" href="{{ root }}/compare.html#{{ city.slug }}">Compare {{ city.name }} with other cities →</a>
+<nav class="topnav" aria-label="Site">
+  <a class="btn" href="{{ root }}/index.html">{{ icon("back") }}All rankings</a>
 </nav>
 {% endblock %}
 
 {% block content %}
-<header class="site-header">
-  <div class="kicker">{{ region }} · {{ city.province }}</div>
-  <h1>{{ city.name }}</h1>
+{# Title on the left, the page's main action (compare) on the right; they stack on phones. #}
+<header class="site-header header-row">
+  <div>
+    <div class="kicker">{{ region }} · {{ city.province }}</div>
+    <h1>{{ city.name }}</h1>
+  </div>
+  <div class="header-actions">
+    <a class="btn btn-primary" href="{{ root }}/compare.html#{{ city.slug }}">{{ icon("compare") }}Compare {{ city.name }} with other cities</a>
+  </div>
 </header>
 
 {# ---- Headline numbers ---------------------------------------------------- #}
@@ -82,6 +88,21 @@
 <section class="card" aria-labelledby="hist-title">
   <h2 id="hist-title">Rank over time</h2>
   <div id="chart-rank" class="chart" data-empty="The rank history builds up with each daily run. Check back in a few days."></div>
+  {# The chart's table equivalent, newest day first. #}
+  {% if rank_rows %}
+  {% call disclosure("rank history") %}
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">Date</th><th scope="col" class="num">Rank</th><th scope="col" class="num">Overall score</th></tr></thead>
+        <tbody>
+          {% for r in rank_rows %}
+          <tr><td>{{ r.date }}</td><td class="num">{{ r.rank|ordinal_rank }}</td><td class="num">{{ r.overall|score }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endcall %}
+  {% endif %}
 </section>
 
 {# ---- Climate charts -------------------------------------------------------- #}
@@ -95,8 +116,7 @@
   <h3>Daily snowfall</h3>
   <div id="chart-snow" class="chart" data-empty="No climate data yet."></div>
   {% if monthly %}
-  <details>
-    <summary>Show monthly table</summary>
+  {% call disclosure("monthly table") %}
     <div class="table-scroll">
       <table>
         <thead><tr><th scope="col">Month</th><th scope="col" class="num">Avg high °C</th><th scope="col" class="num">Avg low °C</th><th scope="col" class="num">Rain mm</th><th scope="col" class="num">Snow cm</th><th scope="col" class="num">Sunshine h</th></tr></thead>
@@ -107,7 +127,7 @@
         </tbody>
       </table>
     </div>
-  </details>
+  {% endcall %}
   {% endif %}
 </section>
 
@@ -123,8 +143,9 @@
   <h3>Average by weekday</h3>
   <div id="chart-traffic-weekday" class="chart" data-empty="No traffic samples yet."></div>
   {% if traffic.rows %}
-  <details>
-    <summary>Show weekday averages</summary>
+  {# The two table toggles sit side by side; an open one takes the full width (see .disclosure-row). #}
+  <div class="disclosure-row">
+  {% call disclosure("weekday averages") %}
     <div class="table-scroll">
       <table>
         <thead><tr><th scope="col">Weekday</th><th scope="col" class="num">Morning rush</th><th scope="col" class="num">Evening rush</th><th scope="col" class="num">Readings</th></tr></thead>
@@ -135,9 +156,8 @@
         </tbody>
       </table>
     </div>
-  </details>
-  <details>
-    <summary>Show every day ({{ traffic.days }})</summary>
+  {% endcall %}
+  {% call disclosure("every day (" ~ traffic.days ~ ")") %}
     <div class="table-scroll">
       <table>
         <thead><tr><th scope="col">Day</th><th scope="col">Date</th><th scope="col" class="num">Morning rush</th><th scope="col" class="num">Evening rush</th><th scope="col" class="num">Readings</th></tr></thead>
@@ -148,7 +168,8 @@
         </tbody>
       </table>
     </div>
-  </details>
+  {% endcall %}
+  </div>
   {% endif %}
 </section>
 

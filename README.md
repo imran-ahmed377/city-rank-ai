@@ -12,7 +12,7 @@ Ranks **30 Canadian cities** on living standards: the largest metro areas, with 
 
 All data comes from public APIs. A GitHub Actions workflow refreshes the data and republishes the dashboard every hour.
 
-**Live dashboard:** https://imran-ahmed377.github.io/city_rank_ai/
+**Live dashboard:** https://imran-ahmed377.github.io/city-rank-ai/
 
 ## What's on the site
 
@@ -71,11 +71,11 @@ Useful options:
 GitHub treats scheduled workflows as best-effort, and in practice runs this one only every 5–7 hours. Traffic needs a sample in every rush hour, so an external free cron service triggers the workflow every hour instead. GitHub's schedule stays as a backup; duplicate runs are harmless because each city is sampled at most once per hour.
 
 1. **Create a GitHub token that can only start this workflow.** Go to GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → *Generate new token*.
-   - Repository access: **Only select repositories** → `city_rank_ai`.
+   - Repository access: **Only select repositories** → `city-rank-ai`.
    - Permissions → Repository permissions → **Actions: Read and write**. Leave everything else at "No access".
    - Pick an expiry date and put a reminder in your calendar to renew it.
 2. **Create a free account at https://cron-job.org** and add a cron job:
-   - URL: `https://api.github.com/repos/imran-ahmed377/city_rank_ai/actions/workflows/city-rank.yml/dispatches`
+   - URL: `https://api.github.com/repos/imran-ahmed377/city-rank-ai/actions/workflows/city-rank.yml/dispatches`
    - Schedule: every hour, at minute 5.
    - Advanced → Request method: **POST**.
    - Headers:

@@ -10,7 +10,7 @@ This file tracks what has been built and what comes next. Tick items off as they
 ## Phase 1: City ranking v2 (done, 2026-10-14)
 
 ### Restructure
-- [x] Renamed the repository from `weathertracker-ai` to `city_rank_ai`.
+- [x] Renamed the repository from `weathertracker-ai` to `city_rank_ai`, then to `city-rank-ai` (2026-12-17). The Python package stays `city_rank/`: import names cannot contain hyphens.
 - [x] Replaced `weather_dashboard.py` with the `city_rank/` package: sources, store, catalog, scoring, dashboard and pipeline.
 - [x] Every module and function is commented, so the code can be read later without outside context.
 - [x] Added CLAUDE.md, SPEC.md and PLAN.md.

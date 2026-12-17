@@ -28,7 +28,7 @@ STATIC_DIR = PACKAGE_DIR / "static"
 # --- HTTP --------------------------------------------------------------------
 # A descriptive User-Agent is polite and is required by some public APIs
 # (Overpass/OpenStreetMap asks clients to identify themselves).
-USER_AGENT = "city_rank_ai/2.0 (+https://github.com/imran-ahmed377/city_rank_ai)"
+USER_AGENT = "city-rank-ai/2.0 (+https://github.com/imran-ahmed377/city-rank-ai)"
 
 # Seconds to wait for a response before giving up on a single request.
 # StatCan and Overpass can be slow, so this is generous.
@@ -36,4 +36,4 @@ HTTP_TIMEOUT = 90
 
 # --- Site --------------------------------------------------------------------
 SITE_TITLE = "City Rank Canada"
-REPO_URL = "https://github.com/imran-ahmed377/city_rank_ai"
+REPO_URL = "https://github.com/imran-ahmed377/city-rank-ai"

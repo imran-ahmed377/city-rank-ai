@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:28:39Z",
+  "generated_at": "2026-12-17T20:39:43Z",
   "sources": [
     {
       "source": "weather",
@@ -8,8 +8,8 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-17T17:28:39Z",
-      "seconds": 1.6
+      "fetched_at": "2026-12-17T20:39:43Z",
+      "seconds": 0.7
     },
     {
       "source": "climate",
@@ -69,8 +69,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-17T17:28:39Z",
-      "seconds": 0.0
+      "fetched_at": "2026-12-17T20:39:43Z",
+      "seconds": 0.3
     }
   ]
 }

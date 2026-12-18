@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:04:07Z",
+  "generated_at": "2026-12-18T22:54:57Z",
   "sources": [
     {
       "source": "weather",
@@ -8,25 +8,25 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 46.1
+      "fetched_at": "2026-12-18T22:54:57Z",
+      "seconds": 1.3
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "updated",
-      "rows": 180,
-      "cities": 30,
-      "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 8.4
+      "state": "cached",
+      "fetched_at": "2026-12-18T19:04:07Z"
     },
     {
       "source": "air_quality",
       "title": "Open-Meteo Air Quality API",
       "url": "https://open-meteo.com/en/docs/air-quality-api",
-      "state": "cached",
-      "fetched_at": "2026-12-18T14:06:13Z"
+      "state": "updated",
+      "rows": 60,
+      "cities": 30,
+      "fetched_at": "2026-12-18T22:54:57Z",
+      "seconds": 4.1
     },
     {
       "source": "crime",
@@ -39,21 +39,17 @@
       "source": "jobs",
       "title": "Statistics Canada – Labour Force Survey (14-10-0459-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410045901",
-      "state": "updated",
-      "rows": 60,
-      "cities": 30,
-      "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 0.9
+      "state": "cached",
+      "fetched_at": "2026-12-18T19:04:07Z"
     },
     {
       "source": "population",
       "title": "Statistics Canada – Population estimates (17-10-0148-01, 17-10-0155-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
-      "state": "updated",
-      "rows": 58,
-      "cities": 29,
+      "state": "cached",
+      "rows": 0,
       "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 1.2
+      "seconds": 0.0
     },
     {
       "source": "housing",
@@ -66,11 +62,8 @@
       "source": "amenities",
       "title": "OpenStreetMap via Overpass API",
       "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
-      "state": "updated",
-      "rows": 140,
-      "cities": 20,
-      "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 1222.5
+      "state": "cached",
+      "fetched_at": "2026-12-18T19:04:07Z"
     },
     {
       "source": "traffic",
@@ -79,8 +72,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-18T19:04:07Z",
-      "seconds": 0.0
+      "fetched_at": "2026-12-18T22:54:57Z",
+      "seconds": 11.4
     }
   ]
 }

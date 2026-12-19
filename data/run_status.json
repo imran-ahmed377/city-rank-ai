@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:54:57Z",
+  "generated_at": "2026-12-19T02:22:44Z",
   "sources": [
     {
       "source": "weather",
@@ -8,8 +8,8 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-18T22:54:57Z",
-      "seconds": 1.3
+      "fetched_at": "2026-12-19T02:22:44Z",
+      "seconds": 1.2
     },
     {
       "source": "climate",
@@ -22,11 +22,8 @@
       "source": "air_quality",
       "title": "Open-Meteo Air Quality API",
       "url": "https://open-meteo.com/en/docs/air-quality-api",
-      "state": "updated",
-      "rows": 60,
-      "cities": 30,
-      "fetched_at": "2026-12-18T22:54:57Z",
-      "seconds": 4.1
+      "state": "cached",
+      "fetched_at": "2026-12-18T22:54:57Z"
     },
     {
       "source": "crime",
@@ -72,8 +69,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-18T22:54:57Z",
-      "seconds": 11.4
+      "fetched_at": "2026-12-19T02:22:44Z",
+      "seconds": 0.0
     }
   ]
 }

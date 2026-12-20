@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:40:06Z",
+  "generated_at": "2026-12-20T13:35:31Z",
   "sources": [
     {
       "source": "weather",
@@ -8,15 +8,18 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-20T06:40:06Z",
-      "seconds": 0.6
+      "fetched_at": "2026-12-20T13:35:31Z",
+      "seconds": 0.8
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "cached",
-      "fetched_at": "2026-12-19T22:22:32Z"
+      "state": "updated",
+      "rows": 180,
+      "cities": 30,
+      "fetched_at": "2026-12-20T13:35:31Z",
+      "seconds": 15.7
     },
     {
       "source": "air_quality",
@@ -25,8 +28,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-20T06:40:06Z",
-      "seconds": 3.3
+      "fetched_at": "2026-12-20T13:35:31Z",
+      "seconds": 3.4
     },
     {
       "source": "crime",
@@ -72,7 +75,7 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-20T06:40:06Z",
+      "fetched_at": "2026-12-20T13:35:31Z",
       "seconds": 0.0
     }
   ]

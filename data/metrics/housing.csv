@@ -1,61 +1,61 @@
 city,metric,value,period,source,fetched_at
-ajax,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-ajax,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-brampton,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-brampton,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-calgary,rent_2br,1908.0,2025,housing,2026-12-15T21:53:19Z
-calgary,rent_change_pct,1.71,2024–2025,housing,2026-12-15T21:53:19Z
-edmonton,rent_2br,1598.0,2025,housing,2026-12-15T21:53:19Z
-edmonton,rent_change_pct,4.51,2024–2025,housing,2026-12-15T21:53:19Z
-halifax,rent_2br,1828.0,2025,housing,2026-12-15T21:53:19Z
-halifax,rent_change_pct,7.03,2024–2025,housing,2026-12-15T21:53:19Z
-hamilton,rent_2br,1659.0,2025,housing,2026-12-15T21:53:19Z
-hamilton,rent_change_pct,1.41,2024–2025,housing,2026-12-15T21:53:19Z
-kelowna,rent_2br,2098.0,2025,housing,2026-12-15T21:53:19Z
-kelowna,rent_change_pct,9.5,2024–2025,housing,2026-12-15T21:53:19Z
-kitchener-waterloo,rent_2br,1816.0,2025,housing,2026-12-15T21:53:19Z
-kitchener-waterloo,rent_change_pct,3.95,2024–2025,housing,2026-12-15T21:53:19Z
-london,rent_2br,1645.0,2025,housing,2026-12-15T21:53:19Z
-london,rent_change_pct,6.75,2024–2025,housing,2026-12-15T21:53:19Z
-markham,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-markham,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-milton,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-milton,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-mississauga,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-mississauga,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-montreal,rent_2br,1346.0,2025,housing,2026-12-15T21:53:19Z
-montreal,rent_change_pct,14.46,2024–2025,housing,2026-12-15T21:53:19Z
-oakville,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-oakville,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-oshawa,rent_2br,1762.0,2025,housing,2026-12-15T21:53:19Z
-oshawa,rent_change_pct,4.26,2024–2025,housing,2026-12-15T21:53:19Z
-ottawa,rent_2br,1757.0,2025,housing,2026-12-15T21:53:19Z
-ottawa,rent_change_pct,4.33,2024–2025,housing,2026-12-15T21:53:19Z
-pickering,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-pickering,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-quebec-city,rent_2br,1276.0,2025,housing,2026-12-15T21:53:19Z
-quebec-city,rent_change_pct,10.09,2024–2025,housing,2026-12-15T21:53:19Z
-regina,rent_2br,1478.0,2025,housing,2026-12-15T21:53:19Z
-regina,rent_change_pct,4.16,2024–2025,housing,2026-12-15T21:53:19Z
-richmond-hill,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-richmond-hill,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-saskatoon,rent_2br,1559.0,2025,housing,2026-12-15T21:53:19Z
-saskatoon,rent_change_pct,5.41,2024–2025,housing,2026-12-15T21:53:19Z
-scarborough,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-scarborough,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-sherbrooke,rent_2br,1062.0,2025,housing,2026-12-15T21:53:19Z
-sherbrooke,rent_change_pct,6.09,2024–2025,housing,2026-12-15T21:53:19Z
-st-catharines-niagara,rent_2br,1527.0,2025,housing,2026-12-15T21:53:19Z
-st-catharines-niagara,rent_change_pct,3.53,2024–2025,housing,2026-12-15T21:53:19Z
-toronto,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-toronto,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-vancouver,rent_2br,2364.0,2025,housing,2026-12-15T21:53:19Z
-vancouver,rent_change_pct,2.2,2024–2025,housing,2026-12-15T21:53:19Z
-vaughan,rent_2br,2045.0,2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-vaughan,rent_change_pct,3.7,2024–2025 · Toronto metro,housing,2026-12-15T21:53:19Z
-victoria,rent_2br,2121.0,2025,housing,2026-12-15T21:53:19Z
-victoria,rent_change_pct,6.32,2024–2025,housing,2026-12-15T21:53:19Z
-windsor,rent_2br,1451.0,2025,housing,2026-12-15T21:53:19Z
-windsor,rent_change_pct,5.45,2024–2025,housing,2026-12-15T21:53:19Z
-winnipeg,rent_2br,1570.0,2025,housing,2026-12-15T21:53:19Z
-winnipeg,rent_change_pct,4.18,2024–2025,housing,2026-12-15T21:53:19Z
+ajax,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+ajax,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+brampton,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+brampton,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+calgary,rent_2br,1906.0,2026,housing,2026-12-22T22:13:23Z
+calgary,rent_change_pct,-0.1,2025–2026,housing,2026-12-22T22:13:23Z
+edmonton,rent_2br,1638.0,2026,housing,2026-12-22T22:13:23Z
+edmonton,rent_change_pct,2.5,2025–2026,housing,2026-12-22T22:13:23Z
+halifax,rent_2br,1923.0,2026,housing,2026-12-22T22:13:23Z
+halifax,rent_change_pct,5.2,2025–2026,housing,2026-12-22T22:13:23Z
+hamilton,rent_2br,1682.0,2026,housing,2026-12-22T22:13:23Z
+hamilton,rent_change_pct,1.39,2025–2026,housing,2026-12-22T22:13:23Z
+kelowna,rent_2br,1979.0,2026,housing,2026-12-22T22:13:23Z
+kelowna,rent_change_pct,-5.67,2025–2026,housing,2026-12-22T22:13:23Z
+kitchener-waterloo,rent_2br,1843.0,2026,housing,2026-12-22T22:13:23Z
+kitchener-waterloo,rent_change_pct,1.49,2025–2026,housing,2026-12-22T22:13:23Z
+london,rent_2br,1730.0,2026,housing,2026-12-22T22:13:23Z
+london,rent_change_pct,5.17,2025–2026,housing,2026-12-22T22:13:23Z
+markham,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+markham,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+milton,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+milton,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+mississauga,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+mississauga,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+montreal,rent_2br,1391.0,2026,housing,2026-12-22T22:13:23Z
+montreal,rent_change_pct,3.34,2025–2026,housing,2026-12-22T22:13:23Z
+oakville,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+oakville,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+oshawa,rent_2br,1808.0,2026,housing,2026-12-22T22:13:23Z
+oshawa,rent_change_pct,2.61,2025–2026,housing,2026-12-22T22:13:23Z
+ottawa,rent_2br,1868.0,2026,housing,2026-12-22T22:13:23Z
+ottawa,rent_change_pct,6.32,2025–2026,housing,2026-12-22T22:13:23Z
+pickering,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+pickering,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+quebec-city,rent_2br,1312.0,2026,housing,2026-12-22T22:13:23Z
+quebec-city,rent_change_pct,2.82,2025–2026,housing,2026-12-22T22:13:23Z
+regina,rent_2br,1501.0,2026,housing,2026-12-22T22:13:23Z
+regina,rent_change_pct,1.56,2025–2026,housing,2026-12-22T22:13:23Z
+richmond-hill,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+richmond-hill,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+saskatoon,rent_2br,1593.0,2026,housing,2026-12-22T22:13:23Z
+saskatoon,rent_change_pct,2.18,2025–2026,housing,2026-12-22T22:13:23Z
+scarborough,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+scarborough,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+sherbrooke,rent_2br,1114.0,2026,housing,2026-12-22T22:13:23Z
+sherbrooke,rent_change_pct,4.9,2025–2026,housing,2026-12-22T22:13:23Z
+st-catharines-niagara,rent_2br,1599.0,2026,housing,2026-12-22T22:13:23Z
+st-catharines-niagara,rent_change_pct,4.72,2025–2026,housing,2026-12-22T22:13:23Z
+toronto,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+toronto,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+vancouver,rent_2br,2421.0,2026,housing,2026-12-22T22:13:23Z
+vancouver,rent_change_pct,2.41,2025–2026,housing,2026-12-22T22:13:23Z
+vaughan,rent_2br,2044.0,2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+vaughan,rent_change_pct,-0.05,2025–2026 · Toronto metro,housing,2026-12-22T22:13:23Z
+victoria,rent_2br,2165.0,2026,housing,2026-12-22T22:13:23Z
+victoria,rent_change_pct,2.07,2025–2026,housing,2026-12-22T22:13:23Z
+windsor,rent_2br,1492.0,2026,housing,2026-12-22T22:13:23Z
+windsor,rent_change_pct,2.83,2025–2026,housing,2026-12-22T22:13:23Z
+winnipeg,rent_2br,1600.0,2026,housing,2026-12-22T22:13:23Z
+winnipeg,rent_change_pct,1.91,2025–2026,housing,2026-12-22T22:13:23Z

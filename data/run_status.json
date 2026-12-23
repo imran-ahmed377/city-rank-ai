@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:13:23Z",
+  "generated_at": "2026-12-23T02:38:32Z",
   "sources": [
     {
       "source": "weather",
@@ -8,42 +8,42 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-22T22:13:23Z",
-      "seconds": 47.9
+      "fetched_at": "2026-12-23T02:38:32Z",
+      "seconds": 0.6
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "updated",
-      "rows": 180,
-      "cities": 30,
-      "fetched_at": "2026-12-22T22:13:23Z",
-      "seconds": 4.7
+      "state": "cached",
+      "fetched_at": "2026-12-22T22:13:23Z"
     },
     {
       "source": "air_quality",
       "title": "Open-Meteo Air Quality API",
       "url": "https://open-meteo.com/en/docs/air-quality-api",
-      "state": "cached",
-      "fetched_at": "2026-12-22T17:00:00Z"
+      "state": "updated",
+      "rows": 60,
+      "cities": 30,
+      "fetched_at": "2026-12-23T02:38:32Z",
+      "seconds": 5.1
     },
     {
       "source": "crime",
       "title": "Statistics Canada – Crime Severity Index (35-10-0026-01, 35-10-0188-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601",
-      "state": "updated",
-      "rows": 60,
-      "cities": 30,
-      "fetched_at": "2026-12-22T22:13:23Z",
-      "seconds": 0.7
+      "state": "cached",
+      "fetched_at": "2026-12-22T22:13:23Z"
     },
     {
       "source": "jobs",
       "title": "Statistics Canada – Labour Force Survey (14-10-0459-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410045901",
-      "state": "cached",
-      "fetched_at": "2026-12-22T02:14:16Z"
+      "state": "updated",
+      "rows": 60,
+      "cities": 30,
+      "fetched_at": "2026-12-23T02:38:32Z",
+      "seconds": 0.6
     },
     {
       "source": "population",
@@ -58,11 +58,8 @@
       "source": "housing",
       "title": "CMHC average rents via Statistics Canada (34-10-0133-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
-      "state": "updated",
-      "rows": 60,
-      "cities": 30,
-      "fetched_at": "2026-12-22T22:13:23Z",
-      "seconds": 0.4
+      "state": "cached",
+      "fetched_at": "2026-12-22T22:13:23Z"
     },
     {
       "source": "amenities",
@@ -78,8 +75,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-22T22:13:23Z",
-      "seconds": 4.7
+      "fetched_at": "2026-12-23T02:38:32Z",
+      "seconds": 0.1
     }
   ]
 }

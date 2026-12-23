@@ -125,10 +125,21 @@ p { margin: 0.4rem 0; }
 .skyline .spokes { stroke-width: 1.2; }
 .skyline .legs { stroke-width: 5; }
 
-/* ---- Top bar: navigation buttons on the left, theme button on the right -------- */
+/* ---- Top bar: navigation buttons on the left; copy link + theme on the right ---- */
 /* Wraps on narrow phones so the buttons never push the page sideways. */
 .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 1rem; min-height: 2.2rem; margin-bottom: 0.5rem; }
-.theme-toggle { margin-left: auto; }   /* shape and glass come from .btn */
+/* Copy link + theme switch, pushed to the right-hand corner. */
+.topbar-actions { display: flex; align-items: center; gap: 0.5rem; margin-left: auto; }
+/* Copy link: shows a link icon, swapped for a check mark once copied (share.js). */
+.copy-link .icon-check { display: none; }
+.copy-link.is-done .icon-link { display: none; }
+.copy-link.is-done .icon-check { display: block; }
+/* On phones the copy button is just its icon, so the top bar stays on one line.
+   The label is hidden visually only: screen readers still announce "Copy link". */
+@media (max-width: 560px) {
+  .copy-link { padding-inline: 0.7rem; }
+  .copy-link .btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 /* Show the moon in light mode (click = go dark) and the sun in dark mode. */
 .theme-toggle .icon-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }

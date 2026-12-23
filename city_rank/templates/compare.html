@@ -15,17 +15,11 @@
 {% endblock %}
 
 {% block content %}
-<header class="site-header header-row">
-  <div>
-    <div class="kicker">Side by side</div>
-    <h1>Compare cities</h1>
-    <p class="lede">Pick any three cities to compare every score, statistic and chart. “Best” marks the strongest of the three on each measure.</p>
-  </div>
-  {# Copies a link to the current three cities. Hidden until compare.js wires it up. #}
-  <div class="header-actions">
-    <button type="button" class="btn" id="copy-link" hidden>{{ icon("link") }}<span class="btn-label">Copy link to this comparison</span></button>
-    <span class="visually-hidden" id="copy-status" aria-live="polite"></span>
-  </div>
+{# To share a comparison, use "Copy link" in the top bar: the URL holds the three cities. #}
+<header class="site-header">
+  <div class="kicker">Side by side</div>
+  <h1>Compare cities</h1>
+  <p class="lede">Pick any three cities to compare every score, statistic and chart. “Best” marks the strongest of the three on each measure.</p>
 </header>
 
 <noscript><div class="card"><p>The comparison needs JavaScript. Each city's full details are on its own page, linked from the <a href="{{ root }}/index.html">rankings</a>.</p></div></noscript>

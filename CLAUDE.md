@@ -26,6 +26,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m city_rank --force         # refetch everything (amenities alone takes several minutes)
 .venv/bin/python scripts/check_statcan_ids.py # verify StatCan member IDs against live metadata
 .venv/bin/python scripts/draw_skyline.py      # regenerate templates/skyline.svg (background art)
+.venv/bin/python scripts/draw_favicon.py      # regenerate the favicons in city_rank/static/ (needs: .venv/bin/pip install pillow)
 ```
 
 To view the site, open `docs/index.html` in a browser. It works from disk.
@@ -48,8 +49,9 @@ city_rank/
   dashboard.py     builds template contexts; render_site() writes docs/
   templates/       Jinja2: base.html, index.html, city.html, compare.html; macros.html (icons, Show/Hide table toggle);
                    skyline.svg (generated background art)
-  static/          style.css (color tokens, light/dark), theme.js (theme button), rankings.js (sliders),
-                   charts.js (shared Plotly helpers), city.js (city charts), compare.js (3-city comparison)
+  static/          style.css (color tokens, light/dark), theme.js (theme button), share.js (Copy link button),
+                   rankings.js (sliders), charts.js (shared Plotly helpers), city.js (city charts),
+                   compare.js (3-city comparison); favicon.svg/.ico + apple-touch-icon.png (generated)
 tests/             pytest, offline; synthetic data + tmp_path
 .github/workflows/city-rank.yml
 ```

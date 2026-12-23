@@ -13,7 +13,8 @@
  *    the three columns so heights can be compared by eye.
  *  - Under each chart row a "Show ... table" toggle button reveals the same numbers
  *    as a table, one column group per city (the charts' table equivalent).
- *  - "Copy link to this comparison" copies the URL with the three cities in it.
+ *  - The URL hash always holds the three cities (from the first load on), so the
+ *    "Copy link" button in the top bar (share.js) copies this exact comparison.
  */
 (function () {
   "use strict";
@@ -59,7 +60,8 @@
 
   // ---- Buttons and table toggles -------------------------------------------------------
 
-  // Inline icons for the buttons built here. Same shapes as templates/macros.html.
+  // Inline icons for the buttons built here. Same shapes as templates/macros.html
+  // (which also adds an icon-<name> class; nothing here needs it).
   const ICONS = {
     chevron: '<path d="M6 9l6 6 6-6"/>',
     forward: '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -110,6 +112,10 @@
   }
 
   let picks = initialPicks();
+  // Put the picks in the URL straight away (not only after a change), so a copied
+  // or bookmarked link always reopens these three cities. replaceState adds no
+  // history entry.
+  history.replaceState(null, "", "#" + picks.join(","));
   const cities = () => picks.map((slug) => D.cities[slug]);
 
   // A city was picked in one column.
@@ -499,39 +505,6 @@
     });
   }
 
-  // ---- "Copy link to this comparison" button ------------------------------------------------
-  // Copies the page address with the three cities in the hash. When the clipboard
-  // can't be used (old browser, permission blocked) it shows the link in a prompt
-  // to copy by hand instead.
-  function setupCopyLink() {
-    const button = document.getElementById("copy-link");
-    if (!button) return;
-    const label = button.querySelector(".btn-label");
-    const status = document.getElementById("copy-status");   // read out by screen readers
-    const idle = label.textContent;
-    let timer = 0;
-    button.addEventListener("click", async () => {
-      const url = location.href.split("#")[0] + "#" + picks.join(",");
-      try {
-        await navigator.clipboard.writeText(url);
-      } catch (e) {
-        window.prompt("Copy this link to share the comparison:", url);
-        return;
-      }
-      // Confirm for 2 seconds: text + check mark + green, then back to normal.
-      label.textContent = "Link copied ✓";
-      status.textContent = "Link copied to the clipboard.";
-      button.classList.add("is-done");
-      clearTimeout(timer);
-      timer = setTimeout(() => {
-        label.textContent = idle;
-        status.textContent = "";
-        button.classList.remove("is-done");
-      }, 2000);
-    });
-    button.hidden = false;   // hidden in the HTML so it never shows without JavaScript
-  }
-
   // ---- Render everything for the current picks ---------------------------------------------
   function render() {
     // Remember which table toggles are open: every section is rebuilt below.
@@ -551,7 +524,6 @@
   }
 
   setupPickers();
-  setupCopyLink();
   render();
   C.onThemeChange(drawCharts);
 })();

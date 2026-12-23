@@ -82,6 +82,10 @@ This file tracks what has been built and what comes next. Tick items off as they
 - [x] City pages: new rank-history table (the rank chart had no table equivalent).
 - [x] Compare page: "Show … table" buttons under the climate, rank and traffic charts (they had no table equivalent), "City page" buttons, and a "Copy link to this comparison" button.
 
+### Favicon and Copy link (2026-12-23)
+- [x] Skyline-logo favicon (SVG + ICO + Apple touch icon), drawn by `scripts/draw_favicon.py`.
+- [x] "Copy link" button in the top-right corner of every page (`static/share.js`). It replaces the compare page's own copy button; the compare URL now always holds the three cities.
+
 ## Phase 3: Later / ideas
 
 - [ ] AI-written daily summary of rank changes. The user decided against this for now; it would need an Anthropic API key secret.

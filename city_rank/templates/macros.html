@@ -1,7 +1,8 @@
 {# Small reusable pieces for the page templates.
    Import with:  {% from "macros.html" import icon, disclosure %}
 
-   icon(name)        an inline stroke icon (24x24 grid, coloured by currentColor) for buttons
+   icon(name)        an inline stroke icon (24x24 grid, coloured by currentColor) for buttons;
+                     it carries the classes "icon icon-<name>" so CSS can swap icons
    disclosure(what)  a "Show <what>" / "Hide <what>" toggle button that reveals the
                      content passed with {% call %}. It is a native <details>/<summary>,
                      so it works without JavaScript and is announced as an expandable button. #}
@@ -13,10 +14,11 @@
   "compare": '<rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="9.5" y="4" width="5" height="16" rx="1.5"/><rect x="16" y="4" width="5" height="16" rx="1.5"/>',
   "chevron": '<path d="M6 9l6 6 6-6"/>',
   "link": '<path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/>',
+  "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
 } %}
 
 {% macro icon(name) -%}
-<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">{{ ICON_PATHS[name]|safe }}</svg>
+<svg class="icon icon-{{ name }}" viewBox="0 0 24 24" aria-hidden="true">{{ ICON_PATHS[name]|safe }}</svg>
 {%- endmacro %}
 
 {% macro disclosure(what) -%}

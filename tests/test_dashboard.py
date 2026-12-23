@@ -58,8 +58,20 @@ def test_pages_use_buttons_and_table_toggles(tmp_path, store):
     # Cities without history get no empty toggle.
     assert "Show rank history" not in (docs / "city" / "calgary.html").read_text(encoding="utf-8")
 
+    # Every page has the "Copy link" button in the top bar (one only: it uses an id).
     compare = (docs / "compare.html").read_text(encoding="utf-8")
-    assert 'id="copy-link"' in compare
+    for page in (index, toronto, compare):
+        assert page.count('id="copy-link"') == 1
+
+
+def test_favicon_is_published_and_linked(tmp_path, store):
+    """The skyline favicon files reach docs/assets and every page links them."""
+    docs = tmp_path / "docs"
+    render_site(_sample_result(), store, {"sources": []}, docs, generated_at=pd.Timestamp("2026-10-15T22:00Z").to_pydatetime())
+    for name in ("favicon.svg", "favicon.ico", "apple-touch-icon.png"):
+        assert (docs / "assets" / name).stat().st_size > 0
+    assert 'href="./assets/favicon.svg" type="image/svg+xml"' in (docs / "index.html").read_text(encoding="utf-8")
+    assert 'href="../assets/favicon.svg"' in (docs / "city" / "toronto.html").read_text(encoding="utf-8")
 
 
 def test_refresh_label():

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:42:33Z",
+  "generated_at": "2026-12-26T01:24:48Z",
   "sources": [
     {
       "source": "weather",
@@ -8,25 +8,25 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-25T20:42:33Z",
-      "seconds": 1.4
+      "fetched_at": "2026-12-26T01:24:48Z",
+      "seconds": 0.7
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "updated",
-      "rows": 180,
-      "cities": 30,
-      "fetched_at": "2026-12-25T20:42:33Z",
-      "seconds": 5.1
+      "state": "cached",
+      "fetched_at": "2026-12-25T20:42:33Z"
     },
     {
       "source": "air_quality",
       "title": "Open-Meteo Air Quality API",
       "url": "https://open-meteo.com/en/docs/air-quality-api",
-      "state": "cached",
-      "fetched_at": "2026-12-25T14:56:20Z"
+      "state": "updated",
+      "rows": 60,
+      "cities": 30,
+      "fetched_at": "2026-12-26T01:24:48Z",
+      "seconds": 5.2
     },
     {
       "source": "crime",
@@ -46,11 +46,10 @@
       "source": "population",
       "title": "Statistics Canada – Population estimates (17-10-0148-01, 17-10-0155-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
-      "state": "updated",
-      "rows": 58,
-      "cities": 29,
+      "state": "cached",
+      "rows": 0,
       "fetched_at": "2026-12-25T20:42:33Z",
-      "seconds": 0.8
+      "seconds": 0.0
     },
     {
       "source": "housing",
@@ -63,11 +62,8 @@
       "source": "amenities",
       "title": "OpenStreetMap via Overpass API",
       "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
-      "state": "updated",
-      "rows": 154,
-      "cities": 22,
-      "fetched_at": "2026-12-25T20:42:33Z",
-      "seconds": 1661.6
+      "state": "cached",
+      "fetched_at": "2026-12-25T20:42:33Z"
     },
     {
       "source": "traffic",
@@ -76,8 +72,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-25T20:42:33Z",
-      "seconds": 8.6
+      "fetched_at": "2026-12-26T01:24:48Z",
+      "seconds": 1.1
     }
   ]
 }

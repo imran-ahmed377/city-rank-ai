@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T06:06:17Z",
+  "generated_at": "2026-12-27T13:42:21Z",
   "sources": [
     {
       "source": "weather",
@@ -8,15 +8,18 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2026-12-27T06:06:17Z",
-      "seconds": 1.2
+      "fetched_at": "2026-12-27T13:42:21Z",
+      "seconds": 0.8
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "cached",
-      "fetched_at": "2026-12-26T23:49:02Z"
+      "state": "updated",
+      "rows": 180,
+      "cities": 30,
+      "fetched_at": "2026-12-27T13:42:21Z",
+      "seconds": 8.1
     },
     {
       "source": "air_quality",
@@ -25,8 +28,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-27T06:06:17Z",
-      "seconds": 4.3
+      "fetched_at": "2026-12-27T13:42:21Z",
+      "seconds": 3.4
     },
     {
       "source": "crime",
@@ -39,8 +42,11 @@
       "source": "jobs",
       "title": "Statistics Canada – Labour Force Survey (14-10-0459-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410045901",
-      "state": "cached",
-      "fetched_at": "2026-12-26T08:50:04Z"
+      "state": "updated",
+      "rows": 60,
+      "cities": 30,
+      "fetched_at": "2026-12-27T13:42:21Z",
+      "seconds": 0.6
     },
     {
       "source": "population",
@@ -72,7 +78,7 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2026-12-27T06:06:17Z",
+      "fetched_at": "2026-12-27T13:42:21Z",
       "seconds": 0.0
     }
   ]

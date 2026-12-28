@@ -9338,3 +9338,12 @@ sampled_at_utc,city,point,current_speed_kmh,free_flow_speed_kmh,confidence,road_
 2026-12-26T01:24:54Z,victoria,6,29,35,0.587066,False
 2026-12-26T01:24:54Z,victoria,7,46,46,1.0,False
 2026-12-26T01:24:54Z,victoria,8,42,42,1.0,False
+2026-12-28T11:57:48Z,halifax,0,23,23,1.0,False
+2026-12-28T11:57:48Z,halifax,1,37,48,0.89,False
+2026-12-28T11:57:48Z,halifax,2,88,88,1.0,False
+2026-12-28T11:57:48Z,halifax,3,84,84,1.0,False
+2026-12-28T11:57:48Z,halifax,4,58,58,1.0,False
+2026-12-28T11:57:48Z,halifax,5,59,59,1.0,False
+2026-12-28T11:57:48Z,halifax,6,49,49,1.0,False
+2026-12-28T11:57:48Z,halifax,7,81,81,1.0,False
+2026-12-28T11:57:48Z,halifax,8,41,41,1.0,False

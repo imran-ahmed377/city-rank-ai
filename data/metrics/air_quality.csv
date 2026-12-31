@@ -1,61 +1,61 @@
 city,metric,value,period,source,fetched_at
-ajax,pm25_mean_90d,6.33,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-ajax,us_aqi_current,25.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-brampton,pm25_mean_90d,7.44,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-brampton,us_aqi_current,33.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-calgary,pm25_mean_90d,7.16,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-calgary,us_aqi_current,59.0,2026-12-31T02:00,air_quality,2026-12-31T08:03:28Z
-edmonton,pm25_mean_90d,8.56,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-edmonton,us_aqi_current,106.0,2026-12-31T02:00,air_quality,2026-12-31T08:03:28Z
-halifax,pm25_mean_90d,4.15,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-halifax,us_aqi_current,33.0,2026-12-31T04:00,air_quality,2026-12-31T08:03:28Z
-hamilton,pm25_mean_90d,5.97,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-hamilton,us_aqi_current,31.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-kelowna,pm25_mean_90d,8.11,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-kelowna,us_aqi_current,31.0,2026-12-31T01:00,air_quality,2026-12-31T08:03:28Z
-kitchener-waterloo,pm25_mean_90d,5.58,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-kitchener-waterloo,us_aqi_current,23.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-london,pm25_mean_90d,5.53,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-london,us_aqi_current,33.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-markham,pm25_mean_90d,6.33,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-markham,us_aqi_current,25.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-milton,pm25_mean_90d,6.66,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-milton,us_aqi_current,27.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-mississauga,pm25_mean_90d,7.44,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-mississauga,us_aqi_current,33.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-montreal,pm25_mean_90d,8.04,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-montreal,us_aqi_current,22.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-oakville,pm25_mean_90d,7.44,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-oakville,us_aqi_current,33.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-oshawa,pm25_mean_90d,5.31,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-oshawa,us_aqi_current,29.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-ottawa,pm25_mean_90d,4.86,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-ottawa,us_aqi_current,31.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-pickering,pm25_mean_90d,6.33,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-pickering,us_aqi_current,25.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-quebec-city,pm25_mean_90d,7.11,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-quebec-city,us_aqi_current,34.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-regina,pm25_mean_90d,4.93,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-regina,us_aqi_current,61.0,2026-12-31T02:00,air_quality,2026-12-31T08:03:28Z
-richmond-hill,pm25_mean_90d,6.68,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-richmond-hill,us_aqi_current,24.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-saskatoon,pm25_mean_90d,5.05,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-saskatoon,us_aqi_current,58.0,2026-12-31T02:00,air_quality,2026-12-31T08:03:28Z
-scarborough,pm25_mean_90d,6.34,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-scarborough,us_aqi_current,27.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-sherbrooke,pm25_mean_90d,4.81,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-sherbrooke,us_aqi_current,32.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-st-catharines-niagara,pm25_mean_90d,5.36,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-st-catharines-niagara,us_aqi_current,35.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-toronto,pm25_mean_90d,6.34,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-toronto,us_aqi_current,27.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-vancouver,pm25_mean_90d,12.39,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-vancouver,us_aqi_current,32.0,2026-12-31T01:00,air_quality,2026-12-31T08:03:28Z
-vaughan,pm25_mean_90d,7.44,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-vaughan,us_aqi_current,33.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-victoria,pm25_mean_90d,6.24,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-victoria,us_aqi_current,31.0,2026-12-31T01:00,air_quality,2026-12-31T08:03:28Z
-windsor,pm25_mean_90d,11.01,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-windsor,us_aqi_current,70.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
-winnipeg,pm25_mean_90d,5.65,2026-10-02 to 2026-12-31,air_quality,2026-12-31T08:03:28Z
-winnipeg,us_aqi_current,52.0,2026-12-31T03:00,air_quality,2026-12-31T08:03:28Z
+ajax,pm25_mean_90d,6.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+ajax,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+brampton,pm25_mean_90d,7.5,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+brampton,us_aqi_current,56.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+calgary,pm25_mean_90d,7.14,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+calgary,us_aqi_current,56.0,2026-12-31T10:00,air_quality,2026-12-31T16:33:10Z
+edmonton,pm25_mean_90d,8.66,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+edmonton,us_aqi_current,98.0,2026-12-31T10:00,air_quality,2026-12-31T16:33:10Z
+halifax,pm25_mean_90d,4.14,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+halifax,us_aqi_current,35.0,2026-12-31T12:00,air_quality,2026-12-31T16:33:10Z
+hamilton,pm25_mean_90d,6.01,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+hamilton,us_aqi_current,51.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+kelowna,pm25_mean_90d,8.09,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+kelowna,us_aqi_current,36.0,2026-12-31T09:00,air_quality,2026-12-31T16:33:10Z
+kitchener-waterloo,pm25_mean_90d,5.62,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+kitchener-waterloo,us_aqi_current,47.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+london,pm25_mean_90d,5.56,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+london,us_aqi_current,50.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+markham,pm25_mean_90d,6.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+markham,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+milton,pm25_mean_90d,6.71,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+milton,us_aqi_current,52.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+mississauga,pm25_mean_90d,7.5,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+mississauga,us_aqi_current,56.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+montreal,pm25_mean_90d,8.02,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+montreal,us_aqi_current,24.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+oakville,pm25_mean_90d,7.5,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+oakville,us_aqi_current,56.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+oshawa,pm25_mean_90d,5.37,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+oshawa,us_aqi_current,47.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+ottawa,pm25_mean_90d,4.86,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+ottawa,us_aqi_current,27.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+pickering,pm25_mean_90d,6.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+pickering,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+quebec-city,pm25_mean_90d,7.09,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+quebec-city,us_aqi_current,33.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+regina,pm25_mean_90d,4.95,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+regina,us_aqi_current,58.0,2026-12-31T10:00,air_quality,2026-12-31T16:33:10Z
+richmond-hill,pm25_mean_90d,6.75,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+richmond-hill,us_aqi_current,54.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+saskatoon,pm25_mean_90d,5.06,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+saskatoon,us_aqi_current,55.0,2026-12-31T10:00,air_quality,2026-12-31T16:33:10Z
+scarborough,pm25_mean_90d,6.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+scarborough,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+sherbrooke,pm25_mean_90d,4.8,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+sherbrooke,us_aqi_current,30.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+st-catharines-niagara,pm25_mean_90d,5.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+st-catharines-niagara,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+toronto,pm25_mean_90d,6.4,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+toronto,us_aqi_current,53.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+vancouver,pm25_mean_90d,12.36,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+vancouver,us_aqi_current,30.0,2026-12-31T09:00,air_quality,2026-12-31T16:33:10Z
+vaughan,pm25_mean_90d,7.5,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+vaughan,us_aqi_current,56.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+victoria,pm25_mean_90d,6.22,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+victoria,us_aqi_current,36.0,2026-12-31T09:00,air_quality,2026-12-31T16:33:10Z
+windsor,pm25_mean_90d,11.06,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+windsor,us_aqi_current,80.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z
+winnipeg,pm25_mean_90d,5.65,2026-10-02 to 2026-12-31,air_quality,2026-12-31T16:33:10Z
+winnipeg,us_aqi_current,40.0,2026-12-31T11:00,air_quality,2026-12-31T16:33:10Z

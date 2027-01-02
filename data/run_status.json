@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:03:21Z",
+  "generated_at": "2027-01-02T09:22:33Z",
   "sources": [
     {
       "source": "weather",
@@ -8,18 +8,15 @@
       "state": "updated",
       "rows": 150,
       "cities": 30,
-      "fetched_at": "2027-01-02T02:03:21Z",
-      "seconds": 0.7
+      "fetched_at": "2027-01-02T09:22:33Z",
+      "seconds": 0.8
     },
     {
       "source": "climate",
       "title": "Open-Meteo Historical Weather API",
       "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "state": "updated",
-      "rows": 180,
-      "cities": 30,
-      "fetched_at": "2027-01-02T02:03:21Z",
-      "seconds": 22.7
+      "state": "cached",
+      "fetched_at": "2027-01-02T02:03:21Z"
     },
     {
       "source": "air_quality",
@@ -28,8 +25,8 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2027-01-02T02:03:21Z",
-      "seconds": 5.1
+      "fetched_at": "2027-01-02T09:22:33Z",
+      "seconds": 5.2
     },
     {
       "source": "crime",
@@ -49,11 +46,10 @@
       "source": "population",
       "title": "Statistics Canada – Population estimates (17-10-0148-01, 17-10-0155-01)",
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710014801",
-      "state": "updated",
-      "rows": 58,
-      "cities": 29,
+      "state": "cached",
+      "rows": 0,
       "fetched_at": "2027-01-02T02:03:21Z",
-      "seconds": 1.4
+      "seconds": 0.0
     },
     {
       "source": "housing",
@@ -66,11 +62,8 @@
       "source": "amenities",
       "title": "OpenStreetMap via Overpass API",
       "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
-      "state": "updated",
-      "rows": 154,
-      "cities": 22,
-      "fetched_at": "2027-01-02T02:03:21Z",
-      "seconds": 1274.1
+      "state": "cached",
+      "fetched_at": "2027-01-02T02:03:21Z"
     },
     {
       "source": "traffic",
@@ -79,7 +72,7 @@
       "state": "updated",
       "rows": 60,
       "cities": 30,
-      "fetched_at": "2027-01-02T02:03:21Z",
+      "fetched_at": "2027-01-02T09:22:33Z",
       "seconds": 0.0
     }
   ]
